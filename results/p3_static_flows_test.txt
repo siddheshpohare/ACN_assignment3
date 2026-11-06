@@ -1,0 +1,22 @@
+== s1 ==
+cookie=0x0, duration=55.679s, table=0, n_packets=116, n_bytes=6960, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535
+cookie=0x0, duration=26.836s, table=0, n_packets=668, n_bytes=1879452, idle_timeout=10, priority=10,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:03 actions=output:2
+cookie=0x0, duration=26.836s, table=0, n_packets=541, n_bytes=36062, idle_timeout=10, priority=10,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:01 actions=output:1
+cookie=0x0, duration=55.682s, table=0, n_packets=29, n_bytes=2222, priority=0 actions=CONTROLLER:65535
+== s2 ==
+cookie=0x0, duration=55.682s, table=0, n_packets=116, n_bytes=6960, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535
+cookie=0x0, duration=26.839s, table=0, n_packets=669, n_bytes=1879550, idle_timeout=10, priority=10,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:03 actions=output:3
+cookie=0x0, duration=26.839s, table=0, n_packets=541, n_bytes=36062, idle_timeout=10, priority=10,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:01 actions=output:2
+cookie=0x0, duration=6.156s, table=0, n_packets=4, n_bytes=168, idle_timeout=10, priority=10,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:02 actions=output:1
+cookie=0x0, duration=6.156s, table=0, n_packets=5514, n_bytes=8328460, idle_timeout=10, priority=10,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:03 actions=output:3
+cookie=0x0, duration=55.685s, table=0, n_packets=28, n_bytes=2096, priority=0 actions=CONTROLLER:65535
+== s3 ==
+cookie=0x0, duration=55.685s, table=0, n_packets=114, n_bytes=6840, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535
+cookie=0x0, duration=26.841s, table=0, n_packets=548, n_bytes=1530892, idle_timeout=10, priority=10,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:03 actions=output:1
+cookie=0x0, duration=26.841s, table=0, n_packets=541, n_bytes=36062, idle_timeout=10, priority=10,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:01 actions=output:2
+cookie=0x0, duration=6.158s, table=0, n_packets=3, n_bytes=126, idle_timeout=10, priority=10,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:02 actions=output:2
+cookie=0x0, duration=6.158s, table=0, n_packets=4488, n_bytes=6777148, idle_timeout=10, priority=10,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:03 actions=output:1
+cookie=0x0, duration=55.687s, table=0, n_packets=28, n_bytes=2096, priority=0 actions=CONTROLLER:65535
+== s4 ==
+cookie=0x0, duration=55.697s, table=0, n_packets=116, n_bytes=6960, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535
+cookie=0x0, duration=55.698s, table=0, n_packets=26, n_bytes=1944, priority=0 actions=CONTROLLER:65535

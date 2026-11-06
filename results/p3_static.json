@@ -1,0 +1,10 @@
+{
+  "label": "static",
+  "ping_avg_rtt_ms": 62.25,
+  "ping_loss_pct": 0.0,
+  "tcp_iperf_h1_h3_mbps": 0.644,
+  "controller_path_log": [
+    "10:39:31 PATH h1->h3 : s1-s2-s3 cost=30.0",
+    "10:39:52 PATH h3->h2 : s3-s2 cost=10.0"
+  ]
+}

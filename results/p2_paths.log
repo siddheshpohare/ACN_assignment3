@@ -1,0 +1,15 @@
+10:32:31 PATH h2->h1 : s2-s1 cost=20.0
+10:32:31 PATH h3->h1 : s3-s2-s1 cost=30.0
+10:32:31 PATH h4->h1 : s4-s1 cost=15.0
+10:32:31 PATH h3->h2 : s3-s2 cost=10.0
+10:32:32 PATH h4->h2 : s4-s3-s2 cost=30.0
+10:32:32 PATH h4->h3 : s4-s3 cost=20.0
+10:33:01 PATH h1->h3 : s1-s4-s3 cost=35.0
+10:39:10 PATH h2->h1 : s2-s1 cost=20.0
+10:39:10 PATH h3->h1 : s3-s2-s1 cost=30.0
+10:39:10 PATH h4->h1 : s4-s1 cost=15.0
+10:39:10 PATH h3->h2 : s3-s2 cost=10.0
+10:39:10 PATH h4->h2 : s4-s3-s2 cost=30.0
+10:39:10 PATH h4->h3 : s4-s3 cost=20.0
+10:39:31 PATH h1->h3 : s1-s2-s3 cost=30.0
+10:39:52 PATH h3->h2 : s3-s2 cost=10.0

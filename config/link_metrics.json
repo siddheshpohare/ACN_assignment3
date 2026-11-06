@@ -1,0 +1,9 @@
+{
+  "_comment": "Link properties of p3_topo.py, keyed by 'lowDpid-highDpid'. bw in Mbps, delay in ms. The controller cannot measure tc shaping, so it reads these values (documented assumption).",
+  "links": {
+    "1-2": {"bw": 2, "delay": 20},
+    "2-3": {"bw": 2, "delay": 10},
+    "3-4": {"bw": 1, "delay": 20},
+    "1-4": {"bw": 1, "delay": 15}
+  }
+}

@@ -1,0 +1,20 @@
+== s1 ==
+cookie=0x0, duration=53.818s, table=0, n_packets=21, n_bytes=1260, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535
+cookie=0x0, duration=24.996s, table=0, n_packets=946, n_bytes=2684232, idle_timeout=10, priority=10,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:03 actions=output:3
+cookie=0x0, duration=24.996s, table=0, n_packets=807, n_bytes=53618, idle_timeout=10, priority=10,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:01 actions=output:1
+cookie=0x0, duration=53.820s, table=0, n_packets=27, n_bytes=2042, priority=0 actions=CONTROLLER:65535
+== s2 ==
+cookie=0x0, duration=53.821s, table=0, n_packets=20, n_bytes=1200, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535
+cookie=0x0, duration=19.452s, table=0, n_packets=5227, n_bytes=7897456, idle_timeout=10, priority=10,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:03 actions=output:3
+cookie=0x0, duration=53.823s, table=0, n_packets=26, n_bytes=1968, priority=0 actions=CONTROLLER:65535
+== s3 ==
+cookie=0x0, duration=53.823s, table=0, n_packets=21, n_bytes=1260, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535
+cookie=0x0, duration=25.001s, table=0, n_packets=865, n_bytes=2442334, idle_timeout=10, priority=10,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:03 actions=output:1
+cookie=0x0, duration=25.001s, table=0, n_packets=809, n_bytes=53750, idle_timeout=10, priority=10,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:01 actions=output:3
+cookie=0x0, duration=19.454s, table=0, n_packets=5142, n_bytes=7768936, idle_timeout=10, priority=10,dl_src=00:00:00:00:00:02,dl_dst=00:00:00:00:00:03 actions=output:1
+cookie=0x0, duration=53.825s, table=0, n_packets=27, n_bytes=2010, priority=0 actions=CONTROLLER:65535
+== s4 ==
+cookie=0x0, duration=53.827s, table=0, n_packets=20, n_bytes=1200, priority=65535,dl_dst=01:80:c2:00:00:0e,dl_type=0x88cc actions=CONTROLLER:65535
+cookie=0x0, duration=25.003s, table=0, n_packets=866, n_bytes=2445296, idle_timeout=10, priority=10,dl_src=00:00:00:00:00:01,dl_dst=00:00:00:00:00:03 actions=output:2
+cookie=0x0, duration=25.003s, table=0, n_packets=808, n_bytes=53684, idle_timeout=10, priority=10,dl_src=00:00:00:00:00:03,dl_dst=00:00:00:00:00:01 actions=output:3
+cookie=0x0, duration=53.828s, table=0, n_packets=27, n_bytes=2054, priority=0 actions=CONTROLLER:65535

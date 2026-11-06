@@ -1,0 +1,14 @@
+== s1 ==
+cookie=0x0, duration=5.545s, table=0, n_packets=0, n_bytes=0, priority=5,dl_dst=ff:ff:ff:ff:ff:ff actions=FLOOD
+cookie=0x0, duration=5.545s, table=0, n_packets=0, n_bytes=0, priority=10,dl_dst=00:00:00:00:00:01 actions=output:1
+cookie=0x0, duration=5.545s, table=0, n_packets=0, n_bytes=0, priority=10,dl_dst=00:00:00:00:00:02 actions=output:2
+cookie=0x0, duration=5.545s, table=0, n_packets=0, n_bytes=0, priority=10,dl_dst=00:00:00:00:00:03 actions=output:3
+cookie=0x0, duration=5.545s, table=0, n_packets=0, n_bytes=0, priority=10,dl_dst=00:00:00:00:00:04 actions=output:4
+cookie=0x0, duration=5.545s, table=0, n_packets=0, n_bytes=0, priority=10,dl_dst=00:00:00:00:00:05 actions=output:4
+== s2 ==
+cookie=0x0, duration=5.550s, table=0, n_packets=0, n_bytes=0, priority=5,dl_dst=ff:ff:ff:ff:ff:ff actions=FLOOD
+cookie=0x0, duration=5.550s, table=0, n_packets=0, n_bytes=0, priority=10,dl_dst=00:00:00:00:00:04 actions=output:1
+cookie=0x0, duration=5.550s, table=0, n_packets=0, n_bytes=0, priority=10,dl_dst=00:00:00:00:00:05 actions=output:2
+cookie=0x0, duration=5.550s, table=0, n_packets=0, n_bytes=0, priority=10,dl_dst=00:00:00:00:00:01 actions=output:3
+cookie=0x0, duration=5.550s, table=0, n_packets=0, n_bytes=0, priority=10,dl_dst=00:00:00:00:00:02 actions=output:3
+cookie=0x0, duration=5.550s, table=0, n_packets=0, n_bytes=0, priority=10,dl_dst=00:00:00:00:00:03 actions=output:3

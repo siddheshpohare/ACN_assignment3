@@ -1,0 +1,12 @@
+{
+  "mode": "proactive",
+  "packet_in_before": 0,
+  "first_ping_ms": 23.2,
+  "avg_rest_ms": 10.38888888888889,
+  "packet_in_after_ping": 0,
+  "pingall_loss_pct": 0.0,
+  "iperf_h1_h4_mbps": 9.53,
+  "packet_in_total": 0,
+  "packet_in_during_test": 0,
+  "flow_entries": 12
+}

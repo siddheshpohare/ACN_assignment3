@@ -1,0 +1,17 @@
+{
+  "connectivity_pingall_loss_pct": 0.0,
+  "before_change": {
+    "avg_rtt_ms": 60.82000000000001,
+    "min_rtt_ms": 60.4,
+    "loss_pct": 0.0,
+    "controller_path_log": []
+  },
+  "after_s2s3_delay_40ms": {
+    "avg_rtt_ms": 70.94,
+    "min_rtt_ms": 70.3,
+    "loss_pct": 0.0,
+    "controller_path_log": [
+      "10:33:01 PATH h1->h3 : s1-s4-s3 cost=35.0"
+    ]
+  }
+}

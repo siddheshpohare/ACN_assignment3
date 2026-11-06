@@ -1,0 +1,92 @@
+{
+  "timestamp": "2026-11-05 04:33:57",
+  "environment_check": {
+    "tools": {
+      "mn": "NOT INSTALLED",
+      "ovs-vsctl": "NOT INSTALLED",
+      "ovs-ofctl": "NOT INSTALLED",
+      "iperf": "NOT INSTALLED",
+      "tc": "/usr/sbin/tc",
+      "python3": "/usr/bin/python3"
+    }
+  },
+  "config_verification": {
+    "link_metrics_valid": true,
+    "link_metrics": {
+      "1-2": {
+        "bw": 2,
+        "delay": 20
+      },
+      "2-3": {
+        "bw": 2,
+        "delay": 10
+      },
+      "3-4": {
+        "bw": 1,
+        "delay": 20
+      },
+      "1-4": {
+        "bw": 1,
+        "delay": 15
+      }
+    }
+  },
+  "part1_verification": {
+    "proactive_port_map_s1_valid": true,
+    "proactive_port_map_s2_valid": true,
+    "reactive_learning_simulation_valid": true
+  },
+  "part2_verification": {
+    "default_delay_path": [
+      1,
+      2,
+      3
+    ],
+    "default_delay_cost_ms": 30.0,
+    "default_delay_test_passed": true,
+    "altered_delay_path": [
+      1,
+      4,
+      3
+    ],
+    "altered_delay_cost_ms": 35.0,
+    "altered_delay_test_passed": true,
+    "bandwidth_metric_path": [
+      1,
+      2,
+      3
+    ],
+    "bandwidth_metric_cost": 100.0,
+    "bandwidth_metric_test_passed": true,
+    "bidirectional_flow_synthesis_passed": true
+  },
+  "part3_verification": {
+    "uncongested_util": 0.25,
+    "uncongested_path": [
+      1,
+      2,
+      3
+    ],
+    "uncongested_cost_ms": 30.0,
+    "uncongested_test_passed": true,
+    "congested_util": 0.9,
+    "congested_path": [
+      1,
+      4,
+      3
+    ],
+    "congested_cost_ms": 35.0,
+    "congested_test_passed": true,
+    "recovered_util": 0.0,
+    "recovered_path": [
+      1,
+      2,
+      3
+    ],
+    "recovered_cost_ms": 30.0,
+    "recovered_test_passed": true
+  },
+  "all_tests_passed": true,
+  "total_failures": 0,
+  "failures": []
+}
